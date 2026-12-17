@@ -7,3 +7,4 @@ langchain-google-genai
 langchain-groq
 langchain-mistralai
 python-dotenv
+langchain_huggingface
