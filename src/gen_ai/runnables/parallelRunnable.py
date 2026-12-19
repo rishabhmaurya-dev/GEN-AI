@@ -1,3 +1,18 @@
+# 1. RunnableParallel (Ek Saath Multiple Kaam Karna)
+# Yeh multiple chains ya tasks ko parallel (ek hi time par) run karta hai aur sabke results ko ek dictionary mein return karta hai.
+
+# JavaScript Comparison: Yeh bilkul JavaScript ke Promise.all() jaisa hai—jab 2–3 independent kaam (jaise short summary, pros/cons, aur quiz) ek saath chalane hon taaki time bache, tab RunnableParallel use hota hai.
+
+# Important Rule: Yeh input ko har branch ko copy karke bhejta hai.
+
+# =======================================================
+
+
+# 2. RunnableLambda (Apna Custom Python Function Chain Mein Jodna)
+# Agar aapko chain ke beech mein apna koi bhi normal Python function (jaise text clean karna, word count nikalna, uppercase karna, ya dict se specific key extract karna) run karna ho, toh aap use RunnableLambda mein wrap karke | (pipe) ke saath use kar sakte hain.
+
+# Bina RunnableLambda ke normal Python function ko chain ke beech mein direct nahi daala ja sakta—yeh use ek LangChain Runnable bana deta hai (jisme .invoke(), .batch(), .stream() kaam karte hain).
+
 from dotenv import load_dotenv
 load_dotenv()
 
