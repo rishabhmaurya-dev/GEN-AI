@@ -1,3 +1,9 @@
+# RunnableSequence (LangChain mein LCEL — LangChain Expression Language ka core building block) alag-alag steps—jaise Prompt → LLM → OutputParser—ko ek ke baad ek (chain ki tarah) execute karne ke liye use hota hai.
+
+# Iska matlab hai ki ek step ka output, agle step ka input ban jata h
+
+
+
 # ==================== normal llm call ===================
 # from dotenv import load_dotenv
 # load_dotenv()
